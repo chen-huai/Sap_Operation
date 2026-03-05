@@ -34,7 +34,7 @@ class ExcelFieldMapper:
             'Currency': ['currency', 'Order_Currency', 'CurrencyType', 'Currency', '货币'],
             'GPC Glo. Par. Code': ['global_partner_code', 'gpc_code', 'Gpc_Code', 'GPC Code', '全球合作伙伴代码'],
             'Material Code': ['material_code', 'Material_Code', 'MaterialCode', 'Material Code', '物料代码'],
-            'SAP No.': ['sap_no', 'SAP_No', 'SAPNo', 'SAP Custom Code', 'SAP编号'],
+            'SAP No.': ['sap_no', 'SAP_No', 'SAPNo', 'SAP Custom Code','SAP Customer Code', 'SAP编号'],
             'Amount': ['Untaxed amount', 'Amount', 'Amount_Money', 'money_amount', '未税金额'],
             'Amount with VAT': ['amount_with_vat', 'Amount_With_VAT', 'Tax-inclusive amount', 'vat_amount', '含税金额'],
             "Revenue\n(RMB)": ["Revenue (RMB)", "Revenue", "未税金额CNY"],
