@@ -35,5 +35,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['Sap_Operate_Logo.ico'],
+    icon=['ch.ico'],
 )
