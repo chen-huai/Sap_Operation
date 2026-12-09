@@ -889,6 +889,7 @@ class Sap():
         try:
             # 锁order操作
             self.session.findById("wnd[1]").sendVKey(0)
+            self.session.findById("wnd[1]").sendVKey(0)
             self.session.findById(
                 "wnd[0]/usr/subSUBSCREEN_HEADER:SAPMV45A:4021/subPART-SUB:SAPMV45A:4701/lblKUAGV-KUNNR").setFocus()
             self.session.findById(
